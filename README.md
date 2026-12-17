@@ -92,7 +92,7 @@ ninja-coder/
 - **Model-Agnostic:** Works reliably with fast daily-driver models as well as deep reasoning models.
 - **Stack-Agnostic:** Tested across backend, mobile, and frontend codebases (.NET/C#, TypeScript, etc.).
 - **Zero Overengineering:** Plain Markdown files, zero runtime dependencies, zero vendor lock-in.
-
+- **Language-Adaptive:** System instructions stay in English for precision, while conversations automatically match the developer's language.
 ---
 
 ## Contributing & License
