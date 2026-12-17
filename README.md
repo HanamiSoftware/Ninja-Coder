@@ -12,7 +12,7 @@ Modern LLMs already know syntax and frameworks. Where autonomous coding agents f
 
 - **Documentation Drift:** Agents blindly trust outdated `README` or roadmap files instead of checking actual source code.
 - **Destructive Overreach:** Unsolicited refactors, deleted "unused" code, overwritten uncommitted changes, or risky Git operations.
-- **Unverified Claims:** Declaring that "everything works" without running builds or tests—or blurring static inspection with runtime verification.
+- **Unverified Claims:** Declaring that "everything works" without running builds or tests or blurring static inspection with runtime verification.
 - **All-or-Nothing Permissions:** Either micromanaging every single file edit or handing over unrestricted access to the entire repository.
 
 Ninja Coder solves this with a two-tier architecture:
