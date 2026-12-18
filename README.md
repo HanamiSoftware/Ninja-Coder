@@ -8,6 +8,8 @@
 
 ## Why Ninja Coder?
 
+*first and foremost: I know markdown files are soft instructions, not real security boundaries or sandboxing. Actual enforcement still belongs to IDE permissions, OS limits, and Git branch protection. This is just about clear rules of engagement and workflow habits.*
+
 Modern LLMs already know syntax and frameworks. Where autonomous coding agents fail in real repositories is **engineering governance**:
 
 - **Documentation Drift:** Agents blindly trust outdated `README` or roadmap files instead of checking actual source code.
